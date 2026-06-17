@@ -6,7 +6,7 @@ This project trains multiple classifiers, compares performance metrics, and serv
 
 ### Developer Information
 - **Author**: Jaya Sri Vardhan Samgoju
-- **Intern ID**: CITS3800
+- **Intern ID**: CT-2184
 - **Email**: srivardhansamgoju@gmail.com
 
 ---
